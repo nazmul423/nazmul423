@@ -1,0 +1,100 @@
+<svg viewBox="0 0 900 250" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Deep Dark Gradient Background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <!-- Ambient Neon Glows -->
+    <radialGradient id="glowCyan" cx="18%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="85%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Tech Grid Pattern -->
+    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.08"/>
+    </pattern>
+
+    <!-- Animated Neon Border -->
+    <linearGradient id="neonBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#A855F7;#10B981;#38BDF8" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#10B981;#38BDF8;#A855F7" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#38BDF8;#A855F7;#10B981" dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Name Text Gradient -->
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#E0F2FE"/>
+      <stop offset="75%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <!-- Center Divider Gradient -->
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Card Frame -->
+  <rect x="4" y="4" width="892" height="242" rx="18" fill="url(#bgGrad)"/>
+  <rect x="4" y="4" width="892" height="242" rx="18" fill="url(#techGrid)"/>
+  <rect x="4" y="4" width="892" height="242" rx="18" fill="url(#glowCyan)"/>
+  <rect x="4" y="4" width="892" height="242" rx="18" fill="url(#glowPurple)"/>
+  <rect x="4" y="4" width="892" height="242" rx="18" fill="none" stroke="url(#neonBorder)" stroke-width="2"/>
+
+  <!-- Top Bar: Window Dots + Live Status Pill + Handle -->
+  <circle cx="32" cy="30" r="5" fill="#EF4444" opacity="0.85"/>
+  <circle cx="50" cy="30" r="5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="68" cy="30" r="5" fill="#10B981" opacity="0.85"/>
+
+  <!-- Live Pulsing Status Pill -->
+  <rect x="615" y="18" width="150" height="24" rx="12" fill="#0D1117" fill-opacity="0.8" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="631" cy="30" r="4" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="642" y="34" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5" fill="#34D399">AVAILABLE FOR WORK</text>
+
+  <!-- Handle Pill -->
+  <rect x="774" y="18" width="100" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="824" y="34" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="600" fill="#94A3B8">@nazmul423</text>
+
+  <!-- Main Name -->
+  <text x="450" y="108" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="35" font-weight="800" letter-spacing="2" fill="url(#nameGrad)">MD NAZMUL HASAN RABBY</text>
+
+  <!-- Glowing Divider -->
+  <rect x="210" y="122" width="480" height="1.8" rx="1" fill="url(#divGrad)"/>
+
+  <!-- Professional Subtitle (Software Engineer বাদ দেওয়া হয়েছে) -->
+  <text x="450" y="149" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#CBD5E1">FULL-STACK WEB DEVELOPER  •  UI/UX ENTHUSIAST</text>
+
+  <!-- Tech & Role Pills -->
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="148" y="176" width="134" height="32" rx="16" fill="#0D1117" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="215" y="196" fill="#38BDF8">⚡ Full-Stack Dev</text>
+
+    <rect x="296" y="176" width="144" height="32" rx="16" fill="#0D1117" fill-opacity="0.85" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="368" y="196" fill="#C084FC">🎨 UI / UX Architect</text>
+
+    <rect x="454" y="176" width="144" height="32" rx="16" fill="#0D1117" fill-opacity="0.85" stroke="#60A5FA" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="526" y="196" fill="#93C5FD">▲ Next.js &amp; Node</text>
+
+    <rect x="612" y="176" width="140" height="32" rx="16" fill="#0D1117" fill-opacity="0.85" stroke="#10B981" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="682" y="196" fill="#34D399">🌐 Open Source</text>
+  </g>
+</svg>
